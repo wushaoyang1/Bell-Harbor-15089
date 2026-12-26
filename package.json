@@ -1,0 +1,19 @@
+{
+  "name": "bell-harbor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "铃港拳台 | Phaser fighting challenge",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "test:balance": "node tests/balance.cjs",
+    "test:replay": "node tests/replay.cjs",
+    "check:files": "node tests/verify-files.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.58.2"
+  }
+}

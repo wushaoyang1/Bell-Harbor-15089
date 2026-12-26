@@ -1,0 +1,1300 @@
+[
+  {
+    "id": "wait",
+    "changes": 0,
+    "mode": "standard",
+    "frame": 1097,
+    "round": 2,
+    "outcome": 1,
+    "phase": "finished",
+    "score": [
+      0,
+      2
+    ],
+    "tally": [
+      0,
+      11
+    ],
+    "hp": [
+      0,
+      100
+    ],
+    "x": [
+      228,
+      449.6
+    ],
+    "history": [
+      {
+        "round": 1,
+        "winner": 1,
+        "reason": "ko",
+        "frame": 530,
+        "hp": [
+          0,
+          100
+        ]
+      },
+      {
+        "round": 2,
+        "winner": 1,
+        "reason": "ko",
+        "frame": 1097,
+        "hp": [
+          0,
+          100
+        ]
+      }
+    ],
+    "events": [
+      {
+        "frame": 98,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      },
+      {
+        "frame": 212,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 64,
+        "guard": 60
+      },
+      {
+        "frame": 336,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 53,
+        "guard": 60
+      },
+      {
+        "frame": 391,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 28,
+        "guard": 60
+      },
+      {
+        "frame": 475,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 3,
+        "guard": 60
+      },
+      {
+        "frame": 530,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 0,
+        "guard": 60
+      },
+      {
+        "frame": 765,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      },
+      {
+        "frame": 818,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 50,
+        "guard": 60
+      },
+      {
+        "frame": 913,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 39,
+        "guard": 60
+      },
+      {
+        "frame": 1044,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 14,
+        "guard": 60
+      },
+      {
+        "frame": 1097,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 60
+      }
+    ]
+  },
+  {
+    "id": "intercept",
+    "changes": 53,
+    "mode": "standard",
+    "frame": 1349,
+    "round": 3,
+    "outcome": 0,
+    "phase": "finished",
+    "score": [
+      2,
+      1
+    ],
+    "tally": [
+      11,
+      4
+    ],
+    "hp": [
+      100,
+      0
+    ],
+    "x": [
+      584.6,
+      815.4
+    ],
+    "history": [
+      {
+        "round": 1,
+        "winner": 1,
+        "reason": "ko",
+        "frame": 516,
+        "hp": [
+          0,
+          6
+        ]
+      },
+      {
+        "round": 2,
+        "winner": 0,
+        "reason": "ko",
+        "frame": 913,
+        "hp": [
+          100,
+          0
+        ]
+      },
+      {
+        "round": 3,
+        "winner": 0,
+        "reason": "ko",
+        "frame": 1349,
+        "hp": [
+          100,
+          0
+        ]
+      }
+    ],
+    "events": [
+      {
+        "frame": 56,
+        "round": 1,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 100,
+        "guard": 60
+      },
+      {
+        "frame": 85,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      },
+      {
+        "frame": 138,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      },
+      {
+        "frame": 138,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 50,
+        "guard": 60
+      },
+      {
+        "frame": 198,
+        "round": 1,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 71,
+        "guard": 24
+      },
+      {
+        "frame": 238,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 60,
+        "guard": 24
+      },
+      {
+        "frame": 264,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 49,
+        "guard": 24
+      },
+      {
+        "frame": 300,
+        "round": 1,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 31,
+        "guard": 0
+      },
+      {
+        "frame": 350,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 6,
+        "guard": 0
+      },
+      {
+        "frame": 404,
+        "round": 1,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 6,
+        "guard": 10
+      },
+      {
+        "frame": 433,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 25,
+        "guard": 60
+      },
+      {
+        "frame": 487,
+        "round": 1,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 6,
+        "guard": 25
+      },
+      {
+        "frame": 516,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 60
+      },
+      {
+        "frame": 680,
+        "round": 2,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 720,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 85,
+        "guard": 24
+      },
+      {
+        "frame": 756,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 60,
+        "guard": 24
+      },
+      {
+        "frame": 809,
+        "round": 2,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 42,
+        "guard": 0
+      },
+      {
+        "frame": 859,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 17,
+        "guard": 0
+      },
+      {
+        "frame": 913,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 0
+      },
+      {
+        "frame": 1077,
+        "round": 3,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 1112,
+        "round": 3,
+        "attacker": 1,
+        "type": "parry",
+        "move": "jab",
+        "damage": 0,
+        "hp": 100,
+        "guard": 60
+      },
+      {
+        "frame": 1141,
+        "round": 3,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 71,
+        "guard": 24
+      },
+      {
+        "frame": 1194,
+        "round": 3,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 53,
+        "guard": 0
+      },
+      {
+        "frame": 1244,
+        "round": 3,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 28,
+        "guard": 0
+      },
+      {
+        "frame": 1299,
+        "round": 3,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 10,
+        "guard": 0
+      },
+      {
+        "frame": 1349,
+        "round": 3,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 0
+      }
+    ]
+  },
+  {
+    "id": "rush",
+    "changes": 71,
+    "mode": "expert",
+    "frame": 1712,
+    "round": 3,
+    "outcome": 0,
+    "phase": "finished",
+    "score": [
+      2,
+      1
+    ],
+    "tally": [
+      8,
+      12
+    ],
+    "hp": [
+      53,
+      0
+    ],
+    "x": [
+      500.8,
+      715
+    ],
+    "history": [
+      {
+        "round": 1,
+        "winner": 1,
+        "reason": "ko",
+        "frame": 472,
+        "hp": [
+          0,
+          3
+        ]
+      },
+      {
+        "round": 2,
+        "winner": 0,
+        "reason": "ko",
+        "frame": 1140,
+        "hp": [
+          14,
+          0
+        ]
+      },
+      {
+        "round": 3,
+        "winner": 0,
+        "reason": "ko",
+        "frame": 1712,
+        "hp": [
+          53,
+          0
+        ]
+      }
+    ],
+    "events": [
+      {
+        "frame": 56,
+        "round": 1,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 87,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      },
+      {
+        "frame": 142,
+        "round": 1,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 78,
+        "guard": 0
+      },
+      {
+        "frame": 192,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 53,
+        "guard": 0
+      },
+      {
+        "frame": 247,
+        "round": 1,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 53,
+        "guard": 10
+      },
+      {
+        "frame": 276,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 50,
+        "guard": 60
+      },
+      {
+        "frame": 329,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 28,
+        "guard": 10
+      },
+      {
+        "frame": 329,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 25,
+        "guard": 60
+      },
+      {
+        "frame": 388,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 14,
+        "guard": 60
+      },
+      {
+        "frame": 423,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 3,
+        "guard": 14
+      },
+      {
+        "frame": 472,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 60
+      },
+      {
+        "frame": 636,
+        "round": 2,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 667,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 89,
+        "guard": 60
+      },
+      {
+        "frame": 702,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 71,
+        "guard": 24
+      },
+      {
+        "frame": 751,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 64,
+        "guard": 60
+      },
+      {
+        "frame": 808,
+        "round": 2,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 71,
+        "guard": 40
+      },
+      {
+        "frame": 837,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 39,
+        "guard": 60
+      },
+      {
+        "frame": 890,
+        "round": 2,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 67,
+        "guard": 5
+      },
+      {
+        "frame": 931,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 14,
+        "guard": 60
+      },
+      {
+        "frame": 984,
+        "round": 2,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 49,
+        "guard": 0
+      },
+      {
+        "frame": 1034,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 24,
+        "guard": 0
+      },
+      {
+        "frame": 1089,
+        "round": 2,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 6,
+        "guard": 0
+      },
+      {
+        "frame": 1140,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 36
+      },
+      {
+        "frame": 1304,
+        "round": 3,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 1335,
+        "round": 3,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 89,
+        "guard": 60
+      },
+      {
+        "frame": 1370,
+        "round": 3,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 78,
+        "guard": 0
+      },
+      {
+        "frame": 1420,
+        "round": 3,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 53,
+        "guard": 0
+      },
+      {
+        "frame": 1475,
+        "round": 3,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 35,
+        "guard": 0
+      },
+      {
+        "frame": 1527,
+        "round": 3,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 35,
+        "guard": 46
+      },
+      {
+        "frame": 1566,
+        "round": 3,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 64,
+        "guard": 60
+      },
+      {
+        "frame": 1620,
+        "round": 3,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 31,
+        "guard": 16
+      },
+      {
+        "frame": 1651,
+        "round": 3,
+        "attacker": 1,
+        "type": "hit",
+        "move": "jab",
+        "damage": 11,
+        "hp": 53,
+        "guard": 60
+      },
+      {
+        "frame": 1676,
+        "round": 3,
+        "attacker": 0,
+        "type": "break",
+        "move": "jab",
+        "damage": 8,
+        "hp": 23,
+        "guard": 0
+      },
+      {
+        "frame": 1712,
+        "round": 3,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 0
+      }
+    ]
+  },
+  {
+    "id": "single-style",
+    "changes": 132,
+    "mode": "expert",
+    "frame": 1180,
+    "round": 2,
+    "outcome": 1,
+    "phase": "finished",
+    "score": [
+      0,
+      2
+    ],
+    "tally": [
+      2,
+      8
+    ],
+    "hp": [
+      0,
+      27
+    ],
+    "x": [
+      556.4,
+      748.2
+    ],
+    "history": [
+      {
+        "round": 1,
+        "winner": 1,
+        "reason": "ko",
+        "frame": 444,
+        "hp": [
+          0,
+          53
+        ]
+      },
+      {
+        "round": 2,
+        "winner": 1,
+        "reason": "ko",
+        "frame": 1180,
+        "hp": [
+          0,
+          27
+        ]
+      }
+    ],
+    "events": [
+      {
+        "frame": 71,
+        "round": 1,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 100,
+        "guard": 60
+      },
+      {
+        "frame": 110,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      },
+      {
+        "frame": 161,
+        "round": 1,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 100,
+        "guard": 60
+      },
+      {
+        "frame": 190,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 50,
+        "guard": 60
+      },
+      {
+        "frame": 251,
+        "round": 1,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 282,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 25,
+        "guard": 60
+      },
+      {
+        "frame": 341,
+        "round": 1,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 78,
+        "guard": 0
+      },
+      {
+        "frame": 395,
+        "round": 1,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 53,
+        "guard": 36
+      },
+      {
+        "frame": 444,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 60
+      },
+      {
+        "frame": 629,
+        "round": 2,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 683,
+        "round": 2,
+        "attacker": 0,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 71,
+        "guard": 24
+      },
+      {
+        "frame": 732,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      },
+      {
+        "frame": 791,
+        "round": 2,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 53,
+        "guard": 0
+      },
+      {
+        "frame": 845,
+        "round": 2,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 53,
+        "guard": 46
+      },
+      {
+        "frame": 874,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 50,
+        "guard": 60
+      },
+      {
+        "frame": 935,
+        "round": 2,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 49,
+        "guard": 10
+      },
+      {
+        "frame": 989,
+        "round": 2,
+        "attacker": 0,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 31,
+        "guard": 0
+      },
+      {
+        "frame": 1043,
+        "round": 2,
+        "attacker": 0,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 31,
+        "guard": 46
+      },
+      {
+        "frame": 1072,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 25,
+        "guard": 60
+      },
+      {
+        "frame": 1133,
+        "round": 2,
+        "attacker": 0,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 27,
+        "guard": 13
+      },
+      {
+        "frame": 1180,
+        "round": 2,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 0,
+        "guard": 60
+      }
+    ]
+  },
+  {
+    "id": "direct",
+    "changes": 0,
+    "mode": "drill",
+    "frame": 70,
+    "round": 1,
+    "outcome": -1,
+    "phase": "fight",
+    "score": [
+      0,
+      0
+    ],
+    "tally": [
+      0,
+      1
+    ],
+    "hp": [
+      75,
+      100
+    ],
+    "x": [
+      491,
+      740
+    ],
+    "history": [],
+    "events": [
+      {
+        "frame": 47,
+        "round": 1,
+        "attacker": 1,
+        "type": "hit",
+        "move": "drive",
+        "damage": 25,
+        "hp": 75,
+        "guard": 60
+      }
+    ]
+  },
+  {
+    "id": "block",
+    "changes": 1,
+    "mode": "drill",
+    "frame": 70,
+    "round": 1,
+    "outcome": -1,
+    "phase": "fight",
+    "score": [
+      0,
+      0
+    ],
+    "tally": [
+      0,
+      0
+    ],
+    "hp": [
+      96,
+      100
+    ],
+    "x": [
+      530,
+      740
+    ],
+    "history": [],
+    "events": [
+      {
+        "frame": 47,
+        "round": 1,
+        "attacker": 1,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      }
+    ]
+  },
+  {
+    "id": "parry",
+    "changes": 1,
+    "mode": "drill",
+    "frame": 70,
+    "round": 1,
+    "outcome": -1,
+    "phase": "fight",
+    "score": [
+      0,
+      0
+    ],
+    "tally": [
+      0,
+      0
+    ],
+    "hp": [
+      100,
+      100
+    ],
+    "x": [
+      540,
+      765
+    ],
+    "history": [],
+    "events": [
+      {
+        "frame": 47,
+        "round": 1,
+        "attacker": 1,
+        "type": "parry",
+        "move": "drive",
+        "damage": 0,
+        "hp": 100,
+        "guard": 60
+      }
+    ]
+  },
+  {
+    "id": "break",
+    "changes": 1,
+    "mode": "drill",
+    "frame": 166,
+    "round": 1,
+    "outcome": -1,
+    "phase": "fight",
+    "score": [
+      0,
+      0
+    ],
+    "tally": [
+      0,
+      0
+    ],
+    "hp": [
+      78,
+      100
+    ],
+    "x": [
+      530,
+      730.8
+    ],
+    "history": [],
+    "events": [
+      {
+        "frame": 47,
+        "round": 1,
+        "attacker": 1,
+        "type": "block",
+        "move": "drive",
+        "damage": 4,
+        "hp": 96,
+        "guard": 24
+      },
+      {
+        "frame": 163,
+        "round": 1,
+        "attacker": 1,
+        "type": "break",
+        "move": "drive",
+        "damage": 18,
+        "hp": 78,
+        "guard": 0
+      }
+    ]
+  }
+]

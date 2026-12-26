@@ -1,0 +1,117 @@
+[
+  {
+    "mode": "standard",
+    "strategy": "idle",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": []
+  },
+  {
+    "mode": "standard",
+    "strategy": "heavy",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": [
+      3701,
+      3707,
+      3714,
+      3716,
+      3717,
+      3719
+    ]
+  },
+  {
+    "mode": "standard",
+    "strategy": "spam",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": [
+      3703,
+      3706,
+      3709,
+      3718,
+      3722,
+      3724
+    ]
+  },
+  {
+    "mode": "standard",
+    "strategy": "counter",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": [
+      3701,
+      3703,
+      3704,
+      3705,
+      3706,
+      3708,
+      3709,
+      3710,
+      3712,
+      3713,
+      3715,
+      3716,
+      3717,
+      3718,
+      3719,
+      3720,
+      3721,
+      3722,
+      3723,
+      3724
+    ]
+  },
+  {
+    "mode": "expert",
+    "strategy": "idle",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": []
+  },
+  {
+    "mode": "expert",
+    "strategy": "heavy",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": []
+  },
+  {
+    "mode": "expert",
+    "strategy": "spam",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": [
+      3701,
+      3719,
+      3720,
+      3722
+    ]
+  },
+  {
+    "mode": "expert",
+    "strategy": "counter",
+    "seedFirst": 3701,
+    "seedLast": 3724,
+    "wins": [
+      3704,
+      3705,
+      3706,
+      3707,
+      3708,
+      3709,
+      3710,
+      3711,
+      3712,
+      3713,
+      3715,
+      3716,
+      3719,
+      3720,
+      3721,
+      3722,
+      3723,
+      3724
+    ]
+  }
+]

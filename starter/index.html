@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>铃港拳台 · Bell Harbor · 素材预览</title>
+<style>
+:root{background:#101928;color:#fff4d6;color-scheme:dark;font:600 16px/1.6 "Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;align-content:center;overscroll-behavior:none}
+#game{width:100vw;height:100vh;height:100dvh;overflow:hidden}
+canvas{display:block;outline:none;touch-action:none}body{user-select:none;-webkit-user-select:none}
+#readout{position:absolute;left:2px;top:0;width:1px;height:1px;white-space:nowrap;overflow:hidden;clip-path:inset(50%)}
+#small{display:none}
+@media(orientation:portrait){
+  #game{height:56.25vw}
+  #small{display:grid;gap:14px;padding:12px 5vw 20px}
+  #small p{margin:0;color:#bbd1df;font-size:14px}
+  .pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  button{font:inherit;background:#263b54;color:#fff2d8;padding:11px 3px;border-radius:11px;border:1px solid #566c85;
+   box-shadow:0 3px 0 #0b1220;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+  button:active,button.gold{background:#ffcb6f;color:#182338}
+  #small .pad{display:none}
+  body[data-view=menu] #small .choose,body[data-view=fight] #small .control,body[data-view=step] #small .control,
+  body[data-view=result] #small .done,body[data-view=pause] #small .paused,body[data-view=guide] #small .guide,
+  body[data-view=replay] #small .again,body[data-view=starter] #small .preview{display:grid}
+}
+</style>
+</head>
+<body data-view="starter">
+<main id="game"></main>
+<div id="readout" aria-label="擂台情况"></div>
+<section id="small" aria-label="竖屏操作">
+<div class="pad preview"><button data-key="prev">上一动作</button><button class="gold" data-key="play">播放 / 停住</button><button data-key="next">下一动作</button></div>
+<p>这是起始美术工程，可切换架势并停在当前画面。</p>
+</section>
+<script src="../vendor/phaser.min.js"></script>
+<script src="../shared/draw.js"></script>
+<script src="../shared/pose.js"></script>
+<script src="../shared/quay.js"></script>
+<script src="../shared/bot.js"></script>
+<script src="../shared/stage.js"></script>
+<script src="./preview.js"></script>
+</body>
+</html>

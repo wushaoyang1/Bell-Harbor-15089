@@ -1,0 +1,130 @@
+{
+  "entry": "reference",
+  "checks": [
+    "R1 exact stage ratio and eight viewports",
+    "R1/R5/R7 mouse, help, sound, difficulty, pause and resume",
+    "R2/R3 startup timing, one-hit damage, heavy strike and whiff",
+    "R4/R5 scripted sparring, ordinary guard, parry and shield break",
+    "R6/R7 complete match through actual keyboard controls",
+    "R6/R7 normal-speed playback agrees and does not double-count victories",
+    "R1/R2 portrait touch controls and landscape in-canvas taps",
+    "R1 independent starter poses and controls",
+    "R8 no external requests or script errors"
+  ],
+  "layouts": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "left": 0,
+      "top": 94,
+      "width": 320,
+      "height": 180,
+      "horizontal": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "left": 0,
+      "top": 212,
+      "width": 390,
+      "height": 219,
+      "horizontal": false
+    },
+    {
+      "viewport": [
+        568,
+        320
+      ],
+      "left": 0,
+      "top": 0,
+      "width": 568,
+      "height": 320,
+      "horizontal": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "left": 0,
+      "top": 207,
+      "width": 768,
+      "height": 432,
+      "horizontal": false
+    },
+    {
+      "viewport": [
+        854,
+        480
+      ],
+      "left": 0,
+      "top": 0,
+      "width": 853,
+      "height": 480,
+      "horizontal": false
+    },
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "horizontal": false
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "left": 0,
+      "top": 45,
+      "width": 1440,
+      "height": 810,
+      "horizontal": false
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "horizontal": false
+    }
+  ],
+  "errors": [],
+  "remote": [],
+  "chromium": "156.0.8078.4",
+  "finish": {
+    "frames": 1349,
+    "hp": [
+      100,
+      0
+    ],
+    "score": [
+      2,
+      1
+    ],
+    "changes": 53
+  },
+  "rotated": {
+    "width": 844,
+    "height": 390,
+    "zoom": 1,
+    "stage": [
+      75,
+      0,
+      693,
+      390
+    ]
+  }
+}
